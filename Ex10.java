@@ -10,7 +10,7 @@ public class Ex10 {
         int c = Integer.parseInt(n.next());
         if(a+b<=c || a+c<=b || b+c<=a){
             System.out.println("Khong the tao thanh tam giac");
-        } else if(a==b && a==c && b==c){
+        } else if(a==b && a==c && a==c){
             System.out.println("Tam giac deu");
         } else if(a==b || a==c || b==c){
             System.out.println("Tam giac can");
@@ -19,3 +19,4 @@ public class Ex10 {
         }
     }
 }
+
